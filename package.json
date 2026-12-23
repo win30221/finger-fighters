@@ -1,0 +1,18 @@
+{
+  "name": "finger-fighters",
+  "private": true,
+  "version": "1.0.0",
+  "description": "指尖對決 — Three.js 手指格鬥遊戲",
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node tests/dash.cjs"
+  },
+  "dependencies": {
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.5",
+    "playwright": "1.56.1"
+  },
+  "engines": {"node": ">=20"}
+}
